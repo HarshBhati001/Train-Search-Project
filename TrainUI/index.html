@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Train Search</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚆 Train Search</h1>
+            <p>Find trains between stations</p>
+        </div>
+
+        <div class="search-section">
+            <div class="input-group">
+                <label for="sourceCode">Source Station Code</label>
+                <input type="text" id="sourceCode" placeholder="e.g., NDLS" value="NDLS">
+            </div>
+
+            <div class="input-group">
+                <label for="destinationCode">Destination Station Code</label>
+                <input type="text" id="destinationCode" placeholder="e.g., CST" value="CST">
+            </div>
+
+            <button class="search-btn" id="searchBtn">Search Trains</button>
+        </div>
+
+        <div class="results-section" id="results"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
